@@ -1,5 +1,5 @@
 ---
-name: sjtu-defense-ppt
+name: sjtu-phd-ppt
 description: 用用户的上海交大答辩模板，将博士论文、年度报告或论文汇报初稿制作成可编辑的中文学术答辩PPT。适用于结合nature-paper2ppt起稿、按个人模板重排图证、统一模板蓝、完善讲述顺序，或调整正文与隐藏答疑页。
 ---
 

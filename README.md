@@ -1,4 +1,4 @@
-# SJTU Defense PPT · 学术答辩幻灯片技能
+# SJTU PhD PPT · 学术答辩幻灯片技能
 
 用论文证据组织答辩，按个人或院校模板生成可编辑的 PowerPoint。适用于博士预答辩、正式答辩、年度考核，以及已有报告的局部调整。附中文说明、8页可编辑样稿及页序检查工具。
 
@@ -6,11 +6,11 @@
 
 ## 下载与使用
 
-- **直接使用模板**：下载 [PowerPoint 模板](https://github.com/mingyueye1996/sjtu-defense-ppt/raw/refs/heads/main/assets/sjtu-defense-starter.pptx)，另存副本，替换图、表和讲者信息。
-- **安装 Codex 技能**：下载 [发布包](https://github.com/mingyueye1996/sjtu-defense-ppt/releases/latest/download/sjtu-defense-ppt.zip)，解压得到 `sjtu-defense-ppt` 文件夹。将整个文件夹放进个人技能目录 `~/.codex/skills/`，或自定义的 `$CODEX_HOME/skills/`。打开新的 Codex 会话，附上论文或旧稿后使用下面的提示词。
+- **直接使用模板**：下载 [PowerPoint 模板](https://github.com/mingyueye1996/sjtu-phd-ppt/raw/refs/heads/main/assets/sjtu-defense-starter.pptx)，另存副本，替换图、表和讲者信息。
+- **安装 Codex 技能**：下载 [发布包](https://github.com/mingyueye1996/sjtu-phd-ppt/releases/latest/download/sjtu-phd-ppt.zip)，解压得到 `sjtu-phd-ppt` 文件夹。将整个文件夹放进个人技能目录 `~/.codex/skills/`，或自定义的 `$CODEX_HOME/skills/`。打开新的 Codex 会话，附上论文或旧稿后使用下面的提示词。
 - **通过 Git 安装**：也可以把本仓库直接克隆到上述技能目录，文件夹内应能直接看到 `SKILL.md`。
 
-> 用 $sjtu-defense-ppt 根据附件论文准备一份30分钟的预答辩报告。沿用我的模板，重点解释方法对照、关键误差和适用范围，交付可编辑PPT和正文放映PDF。
+> 用 $sjtu-phd-ppt 根据附件论文准备一份30分钟的预答辩报告。沿用我的模板，重点解释方法对照、关键误差和适用范围，交付可编辑PPT和正文放映PDF。
 
 ## 制作流程
 
