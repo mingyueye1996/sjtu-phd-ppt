@@ -1,0 +1,4 @@
+interface:
+  display_name: "交大模板 · 学术答辩 PPT"
+  short_description: "用 Nature 方法生成论文初稿，再按个人交大模板编排可编辑答辩报告"
+  default_prompt: "用 $sjtu-defense-ppt 根据我的论文和交大模板制作答辩 PPT，配好讲稿备注并导出放映版。"
